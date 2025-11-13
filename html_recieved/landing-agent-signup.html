@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Landing Agent Signup</title>
+    <meta name="Keywords" content="" />
+    <meta name="Description" content="" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <!-- <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" /> -->
+    <link rel="stylesheet" type="text/css" href="css/styles.css" />
+
+    <style>
+        .header-left-list a {
+            font-size: 18px
+        }
+
+        .header-left-list img {
+            filter: invert(1)
+        }
+
+        .bg-light-success {
+            background-color: #d4eee3 !important
+        }
+
+        .bg-light-purple {
+            background-color: #e3e3ff !important
+        }
+
+        .bg-light-danger {
+            background-color: #ffe2e0 !important
+        }
+
+        .bg-light-warning {
+            background-color: #fff3cd !important
+        }
+
+        .landing-page {
+            margin-top: 50px;
+            z-index: 0
+        }
+
+        .landing-page .shm-top-slider {
+            height: 695px;
+            position: relative
+        }
+
+        .landing-page .shm-top-slider img {
+            height: 695px;
+            width: 100%
+        }
+
+        .progress-bar {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            position: relative;flex-direction: row;
+        }
+
+        .progress {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: #23bf8c;
+            z-index: 0;
+            transform: translateY(-50%);
+            transition: width 0.3s;
+        }
+
+        .progress-step {
+            width: 40px;
+            height: 40px;line-height: 40px;
+            background: #f5f5f5;
+            border-radius: 50%;
+            z-index: 1;
+            transition: background 0.3s;
+        }
+
+        .progress-step-active {
+            background: #23bf8c;color:#fff;
+        }
+
+        .form-step {
+            display: none;
+        }
+
+        .form-step-active {
+            display: block;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .btns-group {
+            display: flex;
+            justify-content: space-between;
+        }
+
+      
+        .btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        @media screen and (max-width:575.98px) {
+            .landing-page {
+                margin-top: 0
+            }
+        }
+    </style>
+
+</head>
+
+<body class="main-search-page homepage bg-white">
+    <header class="header header_style_one w-100 float-start">
+        <div class="middle_bar">
+            <div class="container-fluid">
+                <div class="middle_bar_inner d-flex align-items-center justify-content-center justify-content-between gap-4">
+                    <!-- Logo -->
+                    <div class="logo">
+                        <a href="landingpage.html" class="logo_default"><img src="landingpg/logo.jpg" alt="img"></a>
+                        <a href="landingpage.html" class="logo_sticky"><img src="landingpg/logo.jpg" alt="img"></a>
+                    </div>
+
+
+                    <div class="other_elements_wrapper d-flex align-items-center gap-4">
+
+                        <div class="button-box d-none d-sm-block">
+                            <div class="header-left">
+                                <ul class="d-flex gap-lg-4 gap-md-3 gap-2 align-items-center list-unstyled mb-0">
+                                    <li class="header-left-list d-none d-md-block">
+                                        <p class="header-left-text mb-0">
+                                            <span class="header-left-icon">
+                                                <a href="javascript:void(0)">Agent Helpline</a>
+                                            </span>
+                                        </p>
+                                    </li>
+                                    <li class="header-left-list">
+                                        <p class="header-left-text mb-0">
+                                            <span class="header-left-icon">
+                                                <i class="icofont-headphone-alt"></i>
+                                                <a href="tel:+918792743574"><img src="https://img.icons8.com/?size=100&id=53439&format=png&color=ffffff" class="img-fluid" alt="..." width="20px"> +918792743574</a>
+                                            </span>
+                                        </p>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="button-box d-block">
+                            <a class="btn fw-medium btn-primary btn-sm h-auto" href="landing-agent-signup.html">
+                                <img src="https://img.icons8.com/?size=100&id=26218&format=png&color=ffffff" class="img-fluid me-1" alt="..." width="18px">Agent Register
+                            </a>
+                        </div>
+
+                        <!-- Mobile Menu Toggle Button -->
+                        <!-- <div class="mr_menu_toggle d-xl-none">
+                            <span class="toggle_line"></span>
+                            <span class="toggle_line"></span>
+                            <span class="toggle_line"></span>
+                        </div> -->
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="fixed_menu w-100">
+        <header class="header header_style_one"></header>
+    </div>
+
+    <div class="mr_menu d-xl-none">
+        <button type="button" class="mr_menu_close"><i class="fa fa-times"></i></button>
+        <div class="logo"></div> <!-- Keep this div empty. Logo will come here by JavaScript -->
+        <div class="mr_navmenu"></div> <!-- Keep this div empty. Menu will come here by JavaScript -->
+    </div>
+
+    <div class="landing-page w-100 float-start position-relative">
+        <div class="section">
+
+            <div class="container col-lg-6">
+                <div class="col-lg-10 mx-auto">
+                    <div class="progress-bar">
+                        <div class="progress" id="progress"></div>
+                        <div class="progress-step progress-step-active">1</div>
+                        <div class="progress-step">2</div>
+                        <div class="progress-step">3</div>
+                    </div>
+                </div>
+                <form id="form">
+                    <div class="form-step form-step-active">
+                        <div class="card p-md-4 p-2">
+                            <div class="card-body p-0">
+                                <div class="title-box text-center mb-4">
+                                    <h3 class="text-primary">Agent Signup</h3>
+                                    <p class="mt-2 mb-0">Already have an account? <a href="landing-agent-login.html" class="text-decoration-underline">Sign In</a>
+                                    </p>
+                                </div>
+                    
+                                <div class="booking-form text-start">
+
+                                    <form method="post" action="" name="agentRegister" id="" novalidate="novalidate">
+                    
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Agency or store name" name="store_name">
+                                        </div>
+                    
+                                        <div class="form-group">
+                                            <input required="" type="email" placeholder="Email address" name="email">
+                                        </div>
+                    
+                                        <div class="form-group">
+                                            <input required="" type="password" placeholder="Password" name="password">
+                                        </div>
+                    
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Address" name="address">
+                                        </div>
+                    
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Address line 2" name="address_line">
+                                        </div>
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="City" name="city">
+                                        </div>
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Postcode" name="post_code">
+                                        </div>
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="State" name="state">
+                                        </div>
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Country" name="country">
+                                        </div>
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Full name of store manager or owner"
+                                                name="store_manager_name">
+                                        </div>
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Store telephone number" name="store_phone">
+                                        </div>
+                                        <div class="form-group">
+                                            <input required="" type="email" placeholder="Store email address" name="store_email">
+                                        </div>
+                                        <div class="form-group">
+                                            <input required="" type="email" placeholder="Store manager or owner email address"
+                                                name="store_manager_email">
+                                        </div>
+                                        <div class="form-group">
+                                            <select class="" required="" name="selling_currency">
+                                                <option value="" selected="selected">- Default Selling Currency -
+                                                </option>
+                                                <option value="ARP">ARP</option>
+                                                <option value="ATS">ATS</option>
+                                                <option value="AUD">AUD</option>
+                                                <option value="BBD">BBD</option>
+                                                <option value="BEF">BEF</option>
+                                                <option value="BGL">BGL</option>
+                                                <option value="BMD">BMD</option>
+                                                <option value="BRR">BRR</option>
+                                                <option value="BSD">BSD</option>
+                                                <option value="CAD">CAD</option>
+                                                <option value="CHF">CHF</option>
+                                                <option value="CLP">CLP</option>
+                                                <option value="CNY">CNY</option>
+                                                <option value="CSK">CSK</option>
+                                                <option value="CYP">CYP</option>
+                                                <option value="DEM">DEM</option>
+                                                <option value="DKK">DKK</option>
+                                                <option value="DZD">DZD</option>
+                                                <option value="DZD">DZD</option>
+                                                <option value="ESP">ESP</option>
+                                                <option value="EUR">EUR</option>
+                                                <option value="FIM">FIM</option>
+                                                <option value="FJD">FJD</option>
+                                                <option value="FRF">FRF</option>
+                                                <option value="GBP">GBP</option>
+                                                <option value="GRD">GRD</option>
+                                                <option value="HKD">HKD</option>
+                                                <option value="HUF">HUF</option>
+                                                <option value="IDR">IDR</option>
+                                                <option value="IEP">IEP</option>
+                                                <option value="ILS">ILS</option>
+                                                <option value="INR">INR</option>
+                                                <option value="ISK">ISK</option>
+                                                <option value="ITL">ITL</option>
+                                                <option value="JMD">JMD</option>
+                                                <option value="JOD">JOD</option>
+                                                <option value="JPY">JPY</option>
+                                                <option value="KRW">KRW</option>
+                                                <option value="KRW">KRW</option>
+                                                <option value="LBP">LBP</option>
+                                                <option value="LUF">LUF</option>
+                                                <option value="MXP">MXP</option>
+                                                <option value="MYR">MYR</option>
+                                                <option value="NLG">NLG</option>
+                                                <option value="NLG">NLG</option>
+                                                <option value="NOK">NOK</option>
+                                                <option value="NZD">NZD</option>
+                                                <option value="PHP">PHP</option>
+                                                <option value="PKR">PKR</option>
+                                                <option value="PLZ">PLZ</option>
+                                                <option value="PTE">PTE</option>
+                                                <option value="ROL">ROL</option>
+                                                <option value="RUR">RUR</option>
+                                                <option value="SAR">SAR</option>
+                                                <option value="SDD">SDD</option>
+                                                <option value="SEK">SEK</option>
+                                                <option value="SGD">SGD</option>
+                                                <option value="SKK">SKK</option>
+                                                <option value="THB">THB</option>
+                                                <option value="TRL">TRL</option>
+                                                <option value="TTD">TTD</option>
+                                                <option value="TWD">TWD</option>
+                                                <option value="USD">USD</option>
+                                                <option value="VEB">VEB</option>
+                                                <option value="XAG">XAG</option>
+                                            </select>
+                                        </div>
+                                        <div class="form-group">
+                                            <input required="" type="text"
+                                                placeholder="IATA/ABTA number (or other; please specify if different)" name="iata_number">
+                                        </div>
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Store ID" name="store_id">
+                                        </div>
+                                        <div class="form-group">
+                                            <input required="" type="text"
+                                                placeholder="Business ID (ABN/VAT number or other; please specify if different)"
+                                                name="business_id">
+                                        </div>
+                                        <div class="form-group">
+                                            <span class="w-100 float-start">By proceeding, I agree to the website
+                                                terms of use
+                                                and
+                                                to my personal information being handled in accordance with the
+                                                website’s
+                                                privacy
+                                                policy.</span>
+                                        </div>
+                    
+                                        <div class="form-group mb-0">
+                                            <button type="button" class="btn fw-medium btn-primary btn btn-next">
+                                                Next
+                                            </button>
+                                        </div>
+                                    </form>
+                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="form-step">
+                        <div class="card p-md-4 p-2">
+                            <div class="card-body p-0">
+                                <div class="title-box text-center mb-4">
+                                    <h3 class="text-primary">Company Registration</h3>
+                                </div>
+                                <div class="booking-form text-start">
+
+                                    <form method="post" action="" name="agentRegister" id="" novalidate="novalidate">
+                    
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Taxpayer ID" name="">
+                                        </div>
+                    
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Legal Entity Name" name="">
+                                        </div>
+                    
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Legal Entity City" name="">
+                                        </div>
+                    
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Address" name="">
+                                        </div>
+                    
+                                        <div class="form-group">
+                                            <input required="" type="text" placeholder="Postcode" name="">
+                                        </div>
+                                        
+                                        <div class="form-group mb-0">
+                                            <button type="button" class="btn fw-medium btn-success btn btn-prev">Previous</button>
+                                            <button type="button" class="btn fw-medium btn-primary btn btn-next">
+                                                Next
+                                            </button>
+                                        </div>
+                                    </form>
+                    
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                   
+                    <div class="form-step">
+
+                        <div class="card p-md-4 p-2">
+                            <div class="card-body p-0">
+                              
+                                <div class="booking-form text-start">
+
+                                    <form method="post" action="" name="agentRegister" id="" novalidate="novalidate">
+                    
+                                        <div class="text-center mb-5">
+                                            <h2 class="fw-bold">Welcome to RateHawk</h2>
+                                            <h6>An email has been sent to <span class="text-primary">abc@gmail.com</span> to create a password and log in.</h6>
+                                        </div>
+                                        
+                                        <div class="form-group mb-0">
+                                            <button type="button" class="btn fw-medium btn-success btn-prev">Previous</button>
+                                            <button type="submit" class="btn fw-medium btn-primary">Submit</button>
+                                        </div>
+                                    </form>
+                    
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class=" w-100 float-start">
+        <div class="top-footer footer-background wow fadeInUp">
+            <span class="line"></span>
+            <div class="container">
+                <div class="bg-padding">
+                    <div class="row g-3 gy-sm-3">
+
+                        <div class="col-md-6 col-xl-3 col-lg-2 col-sm-6 col-6">
+                            <div class="foot-content">
+                                <h3><span class="">Discover</span></h3>
+                                <ul>
+
+
+                                    <li>
+                                        <a href="#">About Us</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="#">Hajj Packages</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="#">Privacy Policy</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="#">Hajj &amp; Umrah Terms</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="#">Umrah Packages</a>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-3 col-sm-6 col-lg-3 col-6">
+                            <div class="foot-content">
+                                <h3 class=""></h3>
+                                <div class="foot-content">
+                                    <ul>
+
+
+                                        <li>
+                                            <a href="#">Terms and Conditions</a>
+                                        </li>
+
+                                        <li>
+                                            <a href="#">Halal Holidays</a>
+                                        </li>
+
+                                        <li>
+                                            <a href="#">Contact Us</a>
+                                        </li>
+
+                                        <li>
+                                            <a href="#">Pay for your bookings</a>
+                                        </li>
+
+
+                                        <li>
+                                            <a href="#">FAQ</a>
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-3 col-sm-6 col-lg-4 col-12">
+                            <div class="foot-content">
+                                <h3> Contact </h3>
+                                <div class="foot-content contact-details">
+                                    <ul>
+                                        <li>
+                                            <a href="mailto:info@drishatechnologies.com"> <i class="fa fa-envelope"></i>info@drishatechnologies.com</a>
+                                        </li>
+                                        <li>
+                                            <a href="tel:+918792743574"><i class="fa fa-phone"></i> +918792743574</a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0)"><img src="https://img.icons8.com/?size=100&id=7880&format=png&color=ffc107" class="img-fluid" alt="..." width="28px"> VIP Colony, Komapalli, Berhampur, Ganjam-760004, Odisha</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <ul class="ul-social-icon clearfix social-icon-new">
+                                    <li>
+                                        <a href="#" target="_blank">
+                                            <img src="https://img.icons8.com/?size=100&id=118466&format=png&color=ffc107" width="30px" class="img-fluid" alt="...">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" target="_blank">
+                                            <img src="https://img.icons8.com/?size=100&id=60014&format=png&color=ffc107" width="30px" class="img-fluid" alt="...">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="www.pinterest.com" target="_blank">
+                                            <img src="https://img.icons8.com/?size=100&id=61013&format=png&color=ffc107" width="30px" class="img-fluid" alt="...">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.instagram.com/crowntraveluk/" target="_blank">
+                                            <img src="https://img.icons8.com/?size=100&id=59813&format=png&color=ffc107" width="30px" class="img-fluid" alt="...">
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-3 col-sm-6 col-lg-3 col-12">
+                            <div class="foot-content">
+                                <h3>Subscribe to Our Newsletter</h3>
+                                <div class="newsletter">
+                                    <input type="email" placeholder="Your Email" class="form-control">
+                                    <button class="submit-btn" id="button" role="button">Subscribe »</button>
+                                    <div class="w-100 float-start">
+                                        <img src="landingpg/footer_card_icon.png" class="img-responsive">
+                                        <small class="d-block f-14 text-white">We Accept Below All Cards</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="bottom-footer">
+                    <div class="row">
+                        <div class="col-md-12 col-sm-12">
+                            <div class="lower-footer">
+                                <ul class="ul-social-icon clearfix mb-3">
+                                    <!--  <li><img src="images/icons/iata-footer.png" class="atol" alt="Ibta Icon"></li> -->
+                                    <li><img src="https://crowntraveldevelopment.sauravsadangi.com/assets/uploads/2024/01/1705514617.png" class="iata" alt="Atol Icon"></li>
+                                    <li><img src="https://crowntraveldevelopment.sauravsadangi.com/assets/uploads/2024/01/1705583509.png" class="iata" alt="Atol Icon"></li>
+
+                                    <li><img src="https://crowntraveldevelopment.sauravsadangi.com/assets/uploads/2024/01/1705514648.png" class="ministry" alt="Atol Icon"></li>
+                                    <li><img src="https://crowntraveldevelopment.sauravsadangi.com/assets/uploads/2024/01/1705514668.png" class="trustpilot" alt="trustpilot Icon" width="190px"></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-sm-12">
+                            <p class="about-text">
+
+                                Many of the flights and flight-inclusive holidays on this website are financially protected by the ATOL scheme. But ATOL protection does not apply to all holiday and travel services listed on this website. Please ask us to confirm what protection may apply to your booking. If you do not receive an ATOL Certificate then the booking will not be ATOL protected. If you do receive an ATOL Certificate but all the parts of your trip are not listed on it, those parts will not be ATOL protected. If you have booked a flight only where the ticket is not issued immediately, your flight will be protected under our ATOL. Please see our booking conditions for information, or for more information about financial protection and the ATOL Certificate go to www.atol.org.uk/ATOLCertificate</p>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="cpr-ftr">
+                <div class="container-fluid">
+                    <p class="rights text-center">© COPYRIGHT Drisha Technologies.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- <script src="js/main.js"></script> -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- <script type="text/javascript" src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js"></script> -->
+    <!-- <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script> -->
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js"></script> -->
+    <!-- <script type="text/javascript">
+        $(function () {
+
+            $('input[name="datefilter"]').daterangepicker({
+                "autoApply": true,
+                autoUpdateInput: false,
+                locale: {
+                    cancelLabel: 'Clear'
+                }
+            });
+
+        });
+    </script> -->
+    <script>// script.js
+        const prevBtns = document.querySelectorAll(".btn-prev");
+        const nextBtns = document.querySelectorAll(".btn-next");
+        const progress = document.getElementById("progress");
+        const formSteps = document.querySelectorAll(".form-step");
+        const progressSteps = document.querySelectorAll(".progress-step");
+
+        let formStepsNum = 0;
+
+        nextBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                formStepsNum++;
+                updateFormSteps();
+                updateProgressBar();
+            });
+        });
+
+        prevBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                formStepsNum--;
+                updateFormSteps();
+                updateProgressBar();
+            });
+        });
+
+        function updateFormSteps() {
+            formSteps.forEach(formStep => {
+                formStep.classList.contains("form-step-active") && formStep.classList.remove("form-step-active");
+            });
+
+            formSteps[formStepsNum].classList.add("form-step-active");
+        }
+
+        function updateProgressBar() {
+            progressSteps.forEach((progressStep, idx) => {
+                if (idx < formStepsNum + 1) {
+                    progressStep.classList.add("progress-step-active");
+                } else {
+                    progressStep.classList.remove("progress-step-active");
+                }
+            });
+
+            const progressActive = document.querySelectorAll(".progress-step-active");
+
+            progress.style.width = ((progressActive.length - 1) / (progressSteps.length - 1)) * 100 + "%";
+        }
+    </script>
+
+</body>
+
+</html>
